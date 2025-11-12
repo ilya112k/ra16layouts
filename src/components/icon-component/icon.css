@@ -1,0 +1,7 @@
+.switch {
+  text-align: end;
+  width: 100%;
+  font-size: 5vh;
+  color: rgb(78, 78, 78);
+  cursor: pointer;
+}

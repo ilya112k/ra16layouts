@@ -1,0 +1,40 @@
+.cards > div {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: 25%;
+  align-items: center;
+  margin: 3%;
+  box-shadow: 0px 20px 10px 3px rgba(109, 106, 106, 0.13),
+    -10px 40px 50px 10px rgba(77, 74, 74, 0.322);
+
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between
+}
+
+.cards-list {
+  display: block;
+  margin: auto;
+}
+
+.cards-list > .card-item {
+  flex-direction: row;
+  justify-content: space-between;
+  width: 92%;
+  background-color: rgb(245, 243, 243);
+  padding: 0% 2%;
+}
+
+.cards-list > .card-item > * {
+  width: 20%;
+  position: relative;
+  margin: 0;
+}
+.cards-list > .card-item > .card-item_img {
+  width: 10%;
+}
+
